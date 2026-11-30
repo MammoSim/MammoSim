@@ -60,9 +60,37 @@
   position: relative;
 }
 
-/* Canvas adaptable al navegador */
+
+/* Canvas adaptable al navegador y compatible con gestos táctiles */
 .unity_canvas {
   display: block;
   width: 100% !important;
   height: 100% !important;
+
+  /* Evita que el navegador intercepte los gestos sobre Unity */
+  touch-action: none;
+
+  /* Evita seleccionar elementos al arrastrar */
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+
+
+/*Ajuste de pantalla*/
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .simulation_header {
+    gap: 8px;
+    padding: 6px 10px;
+  }
+
+  .simulation_header h2 {
+    flex-basis: auto;
+    font-size: 1rem;
+  }
+
+  .simulation_header p {
+    font-size: 0.8rem;
+  }
 }
