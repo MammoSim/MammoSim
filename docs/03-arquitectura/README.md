@@ -1,23 +1,48 @@
 # Arquitectura y diseño
 
-MammoSim se organiza en una interfaz web, un backend, un agente tutor y una base de datos. Estos componentes permiten presentar casos simulados, registrar las decisiones del participante y mostrar la retroalimentación.
+MammoSim combina una aplicación React con un simulador Unity WebGL y una API FastAPI. El backend es el único componente que consulta y modifica Firestore. Firebase Authentication autentica las cuentas y FastAPI verifica sus tokens y permisos.
 
-## Componentes del sistema
+## Componentes
 
 | Componente | Responsabilidad |
-| --- | --- |
-| Interfaz web | Presenta la información y las imágenes del caso, recoge las decisiones del participante y muestra los resultados. |
-| Backend | Coordina el flujo de simulación, registra las decisiones y se comunica con el agente tutor mediante una API. |
-| Agente tutor | Proporciona recomendaciones y retroalimentación durante la simulación. |
-| Base de datos | Guarda la información de los casos, las decisiones y los resultados de las simulaciones. |
+|---|---|
+| React y TypeScript | Registro e inicio de sesión, selección de modalidad, catálogo, cursos, historial y ajustes. Integra el build WebGL y entrega el token y el curso a Unity. |
+| Unity WebGL | Presenta los modelos y las preguntas, recoge las decisiones y realiza las peticiones de simulación a FastAPI mediante ApiClient. |
+| FastAPI | Valida tokens, roles, pertenencia al curso y propiedad de las sesiones; registra respuestas y decisiones y calcula resultados. |
+| Tutor del backend | Selecciona recomendaciones preconfiguradas según la decisión inicial. Esta implementación usa reglas; no se documenta como un modelo entrenado. |
+| Firebase Authentication | Gestiona las cuentas y emite los tokens de autenticación. |
+| Firestore | Conserva perfiles, cursos, inscripciones, sesiones, respuestas, decisiones y resultados. |
+
+## Comunicación y despliegue
+
+```mermaid
+flowchart LR
+  R[React en Firebase Hosting] -->|Token y contexto del curso| U[Unity WebGL en el navegador]
+  R -->|HTTPS y token| A[FastAPI en Render]
+  U -->|HTTPS y token| A
+  R --> F[Firebase Authentication]
+  A -->|Verificación del token| F
+  A --> T[Tutor basado en reglas]
+  A --> D[Firestore]
+```
+
+Los archivos WebGL y los modelos GLB se sirven desde Hosting. No se envían credenciales de Firebase Admin al navegador. El rol seleccionado en el login es una validación de interfaz; la autorización efectiva corresponde a FastAPI.
 
 ## Flujo de una simulación
 
-1. El participante selecciona un caso y revisa la información y las imágenes.
-2. Durante la simulación, registra sus decisiones e interactúa con las recomendaciones del agente tutor.
-3. El sistema compara las decisiones con la respuesta de referencia del caso y con las recomendaciones del agente.
-4. El participante consulta sus resultados y la retroalimentación recibida.
+1. El usuario inicia sesión; el servidor determina su rol.
+2. El estudiante selecciona práctica individual o se inscribe mediante el código de un curso.
+3. React entrega el token, el contexto del curso y el caso al puente de Unity.
+4. Unity consulta o crea la sesión y obtiene el caso mediante FastAPI.
+5. El estudiante responde las preguntas técnicas y registra su decisión inicial.
+6. El backend devuelve la recomendación del tutor; el estudiante registra la decisión final.
+7. El backend evalúa y permite cerrar la sesión cuando cumple las condiciones del contrato.
+8. El estudiante consulta su historial; el docente consulta las sesiones asociadas a su propio curso.
 
 ## Documentación técnica
 
-- [Backend](backend/README.md) — Endpoints de la API, esquema de base de datos y guía del equipo.
+- [Backend y contrato de API](backend/README.md).
+- [Ejecución y despliegue](../05-operacion/README.md).
+- [Resultados y limitaciones de pruebas](../04-pruebas/resultados-pruebas.md).
+
+La arquitectura describe el diseño implementado; no sustituye las evidencias de una prueba de integración del build publicado.

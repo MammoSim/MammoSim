@@ -1,3 +1,17 @@
-# Table of contents
+# Índice
 
-* [Page](README.md)
+- [Presentación de MammoSim](README.md)
+- [Gestión del proyecto](01-gestion/README.md)
+- [Requisitos de software](02-requisitos/README.md)
+- [Arquitectura y diseño](03-arquitectura/README.md)
+  - [Backend](03-arquitectura/backend/README.md)
+    - [Endpoints de la API](03-arquitectura/backend/ENDPOINTS.md)
+    - [Esquema de base de datos](03-arquitectura/backend/ESQUEMA_BASE_DE_DATOS.md)
+    - [Guía del equipo backend](03-arquitectura/backend/GUIA_BACKEND_EQUIPO.md)
+- [Pruebas y calidad](04-pruebas/README.md)
+  - [Plan de pruebas](04-pruebas/plan-pruebas.md)
+  - [Casos de prueba](04-pruebas/casos-prueba.md)
+  - [Resultados de pruebas](04-pruebas/resultados-pruebas.md)
+  - [Registro de defectos](04-pruebas/registro-defectos.md)
+- [Ejecución y despliegue](05-operacion/README.md)
+- [Revisión documental y pendientes de entrega](05-operacion/REVISION_DOCUMENTAL.md)

@@ -209,3 +209,8 @@ El sistema deberá mostrar un aviso que indique el carácter académico y experi
 El sistema deberá ser accesible desde distintos navegadores web sin necesidad de instalar software local.
 
 **Criterio de aceptación.** El usuario puede acceder al simulador desde los navegadores definidos para las pruebas.
+
+
+## Fuentes y trazabilidad
+
+Este catálogo no sustituye el SRS ni la matriz de trazabilidad v3.0 citados por el proyecto. Falta enlazar o anexar sus versiones aprobadas y contrastar los identificadores y criterios con [los casos de prueba](../04-pruebas/casos-prueba.md). No se modifica aquí la línea base de requisitos ni se afirma su aprobación.

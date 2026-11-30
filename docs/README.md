@@ -34,3 +34,6 @@ MammoSim está en desarrollo.
 - [Arquitectura y diseño](03-arquitectura/README.md)
   - [Backend](03-arquitectura/backend/README.md) — Endpoints de la API, esquema de base de datos y guía del equipo.
 - [Pruebas y calidad](04-pruebas/README.md)
+
+- [Ejecución y despliegue](05-operacion/README.md)
+- [Revisión documental y pendientes de entrega](05-operacion/REVISION_DOCUMENTAL.md)
