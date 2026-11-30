@@ -14,4 +14,3 @@
   - [Resultados de pruebas](04-pruebas/resultados-pruebas.md)
   - [Registro de defectos](04-pruebas/registro-defectos.md)
 - [Ejecución y despliegue](05-operacion/README.md)
-- [Revisión documental y pendientes de entrega](05-operacion/REVISION_DOCUMENTAL.md)
