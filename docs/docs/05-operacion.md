@@ -128,7 +128,3 @@ El despliegue manual publica los archivos locales de dist: no necesita push prev
 * Completar una sesión con código y comprobar que el docente del curso vea el detalle.
 * Probar la versión móvil y los controles de rotación y zoom.
 * Registrar fecha, commit, build de Unity, navegador, resultado y evidencia.
-
-## Preparación de main
-
-Consultar la [revisión documental y pendientes](revision_documental.md). Una publicación exitosa y un build sin errores no sustituyen una prueba integral ni cierran automáticamente defectos históricos. La automatización mediante GitHub Actions debe documentarse si se configura; no se presupone habilitada.

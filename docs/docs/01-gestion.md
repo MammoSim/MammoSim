@@ -1,18 +1,17 @@
-# Gestión del Proyecto - MammoSim
+# Gestión del proyecto
 
 En este directorio se encuentra la documentación formal del proyecto, teniendo en cuenta la guía PMBOK 6ta Edición y PM2.
 
 ## Índice de Documentación
 
-- [Acta de Constitución] *(Realizada)*
-- [Plan para la Dirección del Proyecto] *(Realizado)*
-- [Gestión del Alcance] *(Realizada)*
-- [Matriz de requisitos] *(Realizada)*
-- [Estructura de Desglose del Trabajo WBS] *(Realizada)*
-- [Cronograma] *(Realizado)*
-- [Gestión de Riesgos] *(Realizado)*
-- [Matriz de Interesado] *(Realizada)*
-
+* \[Acta de Constitución] _(Realizada)_
+* \[Plan para la Dirección del Proyecto] _(Realizado)_
+* \[Gestión del Alcance] _(Realizada)_
+* \[Matriz de requisitos] _(Realizada)_
+* \[Estructura de Desglose del Trabajo WBS] _(Realizada)_
+* \[Cronograma] _(Realizado)_
+* \[Gestión de Riesgos] _(Realizado)_
+* \[Matriz de Interesado] _(Realizada)_
 
 ## Disponibilidad de entregables
 
