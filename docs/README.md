@@ -36,4 +36,3 @@ MammoSim está en desarrollo.
 - [Pruebas y calidad](04-pruebas/README.md)
 
 - [Ejecución y despliegue](05-operacion/README.md)
-- [Revisión documental y pendientes de entrega](05-operacion/REVISION_DOCUMENTAL.md)
