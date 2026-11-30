@@ -33,13 +33,11 @@ Casos clínicos y modelos 3D. Cada caso clínico tiene asociado un modelo 3D de 
 
 ```text
 MammoSim/
-├── .github/ 
+├── .github/
 ├── docs/
 ├── frontend/
 ├── backend/
-├── ml/
-├── test/
-├── infra/
-├── scripts/
+├── tests/
+├── unity/
 ├── .gitignore
 └── README.md
