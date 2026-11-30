@@ -1,5 +1,5 @@
 {
-  "name": "frontend",
+  "name": "mammosim",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,8 +10,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@google/model-viewer": "^4.4.0",
+    "firebase": "^13.4.0",
+    "lucide-react": "^1.66.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.4",
+    "react-unity-webgl": "^10.2.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
