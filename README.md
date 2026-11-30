@@ -2,7 +2,7 @@
 Simulador web de carácter académico y experimental para el entrenamiento y evaluación de la toma de decisiones humano-IA en escenarios de cáncer de mama
 
 # Estado del proyecto
-En desarrollo 
+Finalizado
 
 # Objetivo
 Desarrollar un simulador web (MammoSim) de carácter académico y experimental, mediante casos clínicos y modelos 3D de mama con retroalimentación de un agente tutor inteligente, aplicando las guías PMBOK y TSP, para la evaluación del desempeño del usuario en la toma de decisiones, su capacidad de identificación de errores de la IA y su independencia frente a las recomendaciones de esta, sin sustituir el criterio del profesional clínico.
